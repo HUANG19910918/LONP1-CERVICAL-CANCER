@@ -1,0 +1,19 @@
+{
+  "files": {
+    "Model.csv": {
+      "release": "DepMap 24Q4 Public",
+      "doi": "10.25452/figshare.plus.27993248.v1",
+      "figshare_file_id": 51065297,
+      "size_bytes": 645696,
+      "md5": "675210d17675f3517b0ce39a3c274f16"
+    },
+    "CRISPRGeneEffect.csv": {
+      "release": "DepMap 24Q4 Public",
+      "doi": "10.25452/figshare.plus.27993248.v1",
+      "figshare_file_id": 51064667,
+      "size_bytes": 428678699,
+      "md5": "6edf7ade09b9b34199210b559d4745d3"
+    }
+  },
+  "downloaded_at": "2026-12-11T23:38:14Z"
+}
